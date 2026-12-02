@@ -30,7 +30,7 @@ services:
         exec alembic upgrade head
 
   db:
-    image: postgres:18
+    image: postgres:19
     env_file:
       - path: ${FOUNDRY_ENV_FILE:-.env.dev}
         required: true
